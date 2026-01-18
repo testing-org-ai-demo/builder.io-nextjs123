@@ -1,5 +1,5 @@
 "use client";
-import React from "react";
+import React, { useState } from "react";
 import styles from "./styles.module.css";
 
 interface TableRow {
@@ -9,15 +9,35 @@ interface TableRow {
   jobTitle: string;
 }
 
+interface User {
+  id: number;
+  name: string;
+  email: string;
+  phone: string;
+  joinDate: string;
+  status: "Active" | "Inactive";
+}
+
 interface DashboardProps {
   balance?: string;
 }
 
 function Dashboard({ balance = "$ 1,893.44" }: DashboardProps) {
+  const [activeTab, setActiveTab] = useState<"dashboard" | "users">("dashboard");
+
   const tableData: TableRow[] = [
     { id: 1, name: "Darlene Robertson", dateOfBirth: "02/07/1971", jobTitle: "Dog Trainer" },
     { id: 2, name: "Ronald Richards", dateOfBirth: "28/03/1968", jobTitle: "Marketing Head" },
     { id: 3, name: "Jenone Bell", dateOfBirth: "12/08/1985", jobTitle: "President of Sales" },
+  ];
+
+  const usersData: User[] = [
+    { id: 1, name: "Darlene Robertson", email: "darlene@example.com", phone: "+1 (555) 123-4567", joinDate: "Jan 15, 2023", status: "Active" },
+    { id: 2, name: "Ronald Richards", email: "ronald@example.com", phone: "+1 (555) 234-5678", joinDate: "Feb 20, 2023", status: "Active" },
+    { id: 3, name: "Jenone Bell", email: "jenone@example.com", phone: "+1 (555) 345-6789", joinDate: "Mar 10, 2023", status: "Inactive" },
+    { id: 4, name: "Annette Black", email: "annette@example.com", phone: "+1 (555) 456-7890", joinDate: "Apr 05, 2023", status: "Active" },
+    { id: 5, name: "Marvin McKinney", email: "marvin@example.com", phone: "+1 (555) 567-8901", joinDate: "May 12, 2023", status: "Active" },
+    { id: 6, name: "Leslie Alexander", email: "leslie@example.com", phone: "+1 (555) 678-9012", joinDate: "Jun 22, 2023", status: "Inactive" },
   ];
 
   return (
