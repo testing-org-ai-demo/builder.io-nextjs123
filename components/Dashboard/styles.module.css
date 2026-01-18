@@ -290,19 +290,27 @@
 }
 
 .tableHeader:first-child {
-  width: 72px;
+  width: 60px;
 }
 
 .tableHeader:nth-child(2) {
-  width: 316px;
+  width: 180px;
 }
 
 .tableHeader:nth-child(3) {
-  width: 150px;
+  width: 200px;
 }
 
 .tableHeader:nth-child(4) {
-  width: 358px;
+  width: 160px;
+}
+
+.tableHeader:nth-child(5) {
+  width: 140px;
+}
+
+.tableHeader:nth-child(6) {
+  width: 120px;
 }
 
 .tableRow {
@@ -324,17 +332,64 @@
   letter-spacing: -0.32px;
 }
 
+/* Section Header */
+.sectionHeader {
+  margin-bottom: 32px;
+}
+
+.sectionTitle {
+  color: #545F71;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: -0.64px;
+  margin: 0 0 8px 0;
+}
+
+.sectionSubtitle {
+  color: #9BA5B7;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: -0.32px;
+  margin: 0;
+}
+
+/* Status Badge */
+.statusBadge {
+  display: inline-flex;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: -0.28px;
+}
+
+.statusActive {
+  background: #D1FAE5;
+  color: #065F46;
+}
+
+.statusInactive {
+  background: #FEE2E2;
+  color: #7F1D1D;
+}
+
 /* Responsive adjustments */
 @media (max-width: 1280px) {
   .mainContent {
     max-width: calc(100% - 337px - 25px);
   }
-  
+
   .tableContainer {
     width: 100%;
     max-width: 901px;
   }
-  
+
   .table {
     width: 100%;
   }
