@@ -290,19 +290,27 @@
 }
 
 .tableHeader:first-child {
-  width: 72px;
+  width: 60px;
 }
 
 .tableHeader:nth-child(2) {
-  width: 316px;
+  width: 180px;
 }
 
 .tableHeader:nth-child(3) {
-  width: 150px;
+  width: 200px;
 }
 
 .tableHeader:nth-child(4) {
-  width: 358px;
+  width: 160px;
+}
+
+.tableHeader:nth-child(5) {
+  width: 140px;
+}
+
+.tableHeader:nth-child(6) {
+  width: 120px;
 }
 
 .tableRow {
